@@ -38,12 +38,12 @@ def celebration_page():
         "<h1 style='text-align:center; color:#ed74a3;'>Yay! I love you ❤️</h1>",
         unsafe_allow_html=True
     )
-    
+    st.markdown("<h5 style='color:#ffffff'>It's a date. Will communicate further details 😌</h5>", unsafe_allow_html=True)
     show_flower_video()
     st.markdown("<h7 style='color:#ffffff'>Click image to activate</h7>", unsafe_allow_html=True)
     play_song()
     fire_confetti()
-    st.markdown("<h5 style='color:#ffffff'>It's a date. Will communicate further details 😌</h5>", unsafe_allow_html=True)
+    
     
 
     if st.button("Back"):
@@ -63,4 +63,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
