@@ -40,6 +40,7 @@ def celebration_page():
     )
     
     show_flower_video()
+    st.markdown("<h7 style='color:#ffffff'>Click image to activate</h7>", unsafe_allow_html=True)
     play_song()
     fire_confetti()
     st.markdown("<h5 style='color:#ffffff'>It's a date. Will communicate further details 😌</h5>", unsafe_allow_html=True)
@@ -62,3 +63,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
